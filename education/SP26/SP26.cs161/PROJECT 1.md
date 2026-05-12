@@ -14,7 +14,7 @@ The code is vulnerable because integer overflow
 ![[Screenshot 2026-02-06 at 3.20.31 PM.png]]
 ## Magic Number
 We first determined
-![[Screenshot 2026-02-06 at 3.20.09 PM.png]]
+![[Screenshot 2026-02-06 at 3.20.09 PM.png|675x200]]
 ## Exploit Structure
 Here is the stack diagram
 
